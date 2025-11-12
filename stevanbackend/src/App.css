@@ -1,0 +1,184 @@
+/* Estilos generales de la aplicación */
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+.search-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-type-select, .property-type-select {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Estilos para el contenedor principal */
+.app-container {
+  display: flex;
+  height: 100vh;
+}
+
+/* Estilos para el panel de búsqueda */
+.search-panel {
+  width: 60%; /* Cambiado de 300px a 60% para cumplir con el requisito */
+  padding: 20px;
+  background-color: #f9f9f9;
+  overflow-y: auto; /* Permite hacer scroll si el contenido es muy largo */
+}
+
+/* Estilos para el campo de búsqueda de ubicación */
+.location-search-input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+/* Estilos para el dropdown de autocompletado (no usado en esta versión) */
+.autocomplete-dropdown-container {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  margin-top: 5px;
+}
+
+.suggestion-item {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.suggestion-item--active {
+  background-color: #f0f0f0;
+}
+
+/* Estilos para el panel del mapa */
+.map-panel {
+  width: 40%; /* Cambiado de flex: 1 a 40% para cumplir con el requisito */
+  padding: 20px;
+  position: relative;
+}
+
+/* Estilos para el mapa */
+.map {
+  height: 500px; /* Altura fija para el mapa */
+  width: 100%;
+}
+
+/* Estilos para el listado de resultados */
+.results-overlay {
+  margin-top: 20px; /* Ajustado para no superponerse al mapa */
+  background: rgba(255, 255, 255, 0.9);
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  max-width: 100%; /* Ajustado para usar todo el ancho disponible */
+  overflow-y: auto;
+  max-height: 80vh;
+}
+
+/* Estilos para los botones de distancia */
+.distance-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.distance-buttons button {
+  padding: 5px 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+.distance-buttons button:hover {
+  background-color: #f0f0f0;
+}
+
+/* Estilos para el mensaje de error */
+.error-message {
+  color: red;
+  margin-top: 10px;
+}
+
+/* Estilos para las tarjetas de propiedad */
+.property-card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  background-color: #fff;
+}
+
+/* Estilos para el contenedor de detalles */
+.property-details-container {
+  display: flex;
+  height: 100vh;
+}
+
+.property-details-left {
+  width: 60%;
+  padding: 20px;
+}
+
+.property-details-right {
+  width: 40%;
+  padding: 20px;
+}
+
+.detail-section {
+  margin-bottom: 20px;
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+  .app-container, .property-details-container {
+    flex-direction: column;
+  }
+  .search-panel, .map-panel, .property-details-left, .property-details-right {
+    width: 100%;
+  }
+  .results-overlay {
+    position: static;
+    max-width: 100%;
+  }
+}

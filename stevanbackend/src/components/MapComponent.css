@@ -1,0 +1,16 @@
+/* Cambia el color del icono por defecto a rojo */
+.leaflet-marker-icon {
+    background-color: red; /* Cambia el color a rojo */
+  }
+  
+  /* Aumenta el tamaño del icono por defecto */
+  .leaflet-marker-icon img {
+    width: 25px;      /* Ajusta el ancho a tu gusto */
+    height: 41px;     /* Ajusta la altura a tu gusto */
+  }
+  
+  /* Ajustar la sombra si es necesario */
+  .leaflet-marker-shadow {
+      /* Puedes ajustar la sombra si es necesario */
+      box-shadow: 0 1px 5px rgba(0, 0, 0, 0.65); /* Ejemplo de ajuste de sombra */
+  }

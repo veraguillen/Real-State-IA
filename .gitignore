@@ -1,0 +1,33 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Logs
+logs/
+*.log
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+.env
+*.env
+
+# IDEs/Editor config
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Otros
+dist/
+build/
+coverage/
