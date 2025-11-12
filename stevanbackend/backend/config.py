@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # Cambia AIRNOW_API_KEY a AIR_NOW_API para coincidir con las importaciones
-WEATHER_API_KEY = os.getenv("WEATHER_API_KEY", "f90867141a0124126621b696457af244")
+WEATHER_API_KEY = os.getenv("WEATHER_API_KEY")
 ZILLOW_API_KEY = os.getenv("ZILLOW_API_KEY", "8420a02cfemshf6508791aa7eb61p1f89cajsne0f4d8ee723b")
 AIR_NOW_API = os.getenv("AIR_NOW_API", "E212717F-7745-4389-ABD1-F43CB98021C7")
 WALK_API = os.getenv("WALK_API", "811c8b375a3729e13394a6dbbe6ad470")
