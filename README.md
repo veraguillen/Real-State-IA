@@ -1,4 +1,4 @@
-# 🏠 Inmobiliaria Steva IA
+# 🏠 Inmobiliaria Invest IA
 
 
 > Plataforma inmobiliaria moderna con análisis avanzado e integración de inteligencia artificial para gestión, visualización y análisis de propiedades.
@@ -38,7 +38,7 @@
 ### 1. Clonar el Repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/inmobiliariaStevanIA.git
+git clone https://github.com/veraguillen/Real-State-IA
 cd inmobiliariaStevanIA
 ```
 
